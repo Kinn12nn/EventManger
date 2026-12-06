@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Event Manager (SQLite)</string>
+    <string name="title_add_event">Add New Event</string>
+    <string name="title_edit_event">Edit Event</string>
+    <string name="title_event_list">Saved Events</string>
+    <string name="hint_event_name">Event Name *</string>
+    <string name="hint_event_date">Event Date (DD/MM/YYYY) *</string>
+    <string name="hint_event_location">Event Location *</string>
+    <string name="hint_event_organiser">Event Organiser *</string>
+    <string name="label_event_type">Type:</string>
+    <string name="label_event_status">Status:</string>
+    <string name="btn_add_event">Save Event</string>
+    <string name="btn_update_event">Update Event</string>
+    <string name="btn_cancel_edit">Cancel</string>
+    <string name="empty_list_msg">No events in database. Add a new event above!</string>
+
+    <string-array name="event_types">
+        <item>Conference</item>
+        <item>Workshop</item>
+        <item>Seminar</item>
+        <item>Social</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="event_statuses">
+        <item>Upcoming</item>
+        <item>Completed</item>
+        <item>Cancelled</item>
+    </string-array>
+</resources>

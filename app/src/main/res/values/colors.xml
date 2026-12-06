@@ -1,0 +1,14 @@
+<resources>
+    <color name="primary_indigo">#3F51B5</color>
+    <color name="primary_dark">#303F9F</color>
+    <color name="bg_screen">#F4F6F9</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="badge_bg">#E8EAF6</color>
+
+    <!-- Màu cho Event Status -->
+    <color name="status_upcoming">#1976D2</color>
+    <color name="status_completed">#2E7D32</color>
+    <color name="status_cancelled">#D32F2F</color>
+</resources>
